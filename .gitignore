@@ -1,0 +1,5 @@
+data/
+__pycache__/
+*.pt
+results/*/detections_raw.json
+results/*/annotated/

@@ -1,0 +1,10 @@
+{
+  "fp_total": 76,
+  "fp_by_kitti_class": {
+    "DontCare": 23,
+    "no KITTI object": 49,
+    "Van": 4
+  },
+  "precision_strict": 0.5189873417721519,
+  "precision_kitti_protocol": 0.6259541984732825
+}
